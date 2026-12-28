@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meine erste App</title>
+  <style>
+    body {
+      font-family: -apple-system, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #121212;
+      color: white;
+    }
+    h1 { font-size: 4rem; margin: 20px; }
+    button {
+      font-size: 1.5rem;
+      padding: 15px 30px;
+      border-radius: 15px;
+      border: none;
+      background-color: #0A84FF;
+      color: white;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <p>Meine erste iPhone-App</p>
+  <h1 id="zahl">0</h1>
+  <button onclick="hochzaehlen()">Klick mich!</button>
+
+  <script>
+    let count = 0;
+    function hochzaehlen() {
+      count++;
+      document.getElementById('zahl').innerText = count;
+    }
+  </script>
+</body>
+</html>
